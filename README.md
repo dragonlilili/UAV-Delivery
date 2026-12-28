@@ -1,6 +1,12 @@
 # UAV-Delivery
 
-UAV-Delivery contains **423,486 trajectory records from 1,471 delivery missions** flown by three UAVs. It pairs 3D flight paths and battery measurements with payload and weather data for research on trajectory prediction and last-mile delivery.
+UAV-Delivery pairs 3D flight trajectories and battery measurements with payload and weather data from real-world delivery missions.
+
+**This repository provides a 20% sample of the dataset**, with 84,697 telemetry records from 294 complete missions flown by three UAVs. The sample preserves the original mission splits and observation times.
+
+## Request the full dataset
+
+The full dataset contains **423,486 records from 1,471 missions**. To request access, email [lizlong7@mail.sysu.edu.cn](mailto:lizlong7@mail.sysu.edu.cn) with your name, affiliation and a brief description of your intended use. Requests are reviewed individually. Access to the full dataset requires approval.
 
 ## Dataset files
 
@@ -47,7 +53,7 @@ Each row describes one delivery mission.
 
 ## Quick start
 
-To resample the trajectories at 1 Hz, run these commands from the extracted dataset folder with Python 3.10 or later.
+To resample the trajectories at 1 Hz, run these commands from the repository root with Python 3.10 or later.
 
 ```bash
 python -m pip install -r requirements.txt
@@ -55,7 +61,3 @@ python preprocess.py
 ```
 
 The script saves the result to `data/trajectories_1hz.csv`.
-
-## Data access
-
-Please obtain approval from the data provider before accessing or redistributing the dataset.
